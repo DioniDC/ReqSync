@@ -50,7 +50,7 @@ Basta enviar um áudio pelo WhatsApp → o sistema **transcreve, organiza os req
 
 1. Clone o repositório:
    ```bash
-   git clone https://github.com/seu-usuario/reqsync.git
+   git clone https://github.com/DioniDC/ReqSync.git
    cd reqsync
    ```
 
@@ -136,24 +136,3 @@ Basta enviar um áudio pelo WhatsApp → o sistema **transcreve, organiza os req
 - Conta WhatsApp ativa
 
 ---
-
-## 📈 Roadmap
-
-- [ ] Painel web com histórico e estatísticas  
-- [ ] Suporte a múltiplos idiomas  
-- [ ] Integração com Jira/Trello  
-- [ ] Exportação também em Word  
-- [ ] API REST pública  
-
----
-
-## 👨‍💻 Autoria
-
-**ReqSync** foi desenvolvido com ❤️ por Manus AI + colaboração.  
-Feito para times que querem transformar **falas em requisitos claros** sem esforço.
-
----
-
-## 📜 Licença
-
-Este projeto está licenciado sob a licença MIT – veja o arquivo [LICENSE](LICENSE) para mais detalhes.
